@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "term": "Algorithm",
+    "phonetic": "AL-guh-ri-thuhm",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "అల్గారిథమ్ (క్రమసూత్రం)",
+      "meaning": "ఒక సమస్యను పరిష్కరించడానికి అనుసరించే దశలవారీ పద్ధతి."
+    },
+    "hi": {
+      "word": "एल्गोरिथ्म (कलन विधि)",
+      "meaning": "किसी समस्या को हल करने के लिए चरण-दर-चरण निर्देशों का समूह।"
+    },
+    "ta": {
+      "word": "அல்காரிதம் (படிமுறைத் தீர்வு)",
+      "meaning": "ஒரு சிக்கலைத் தீர்க்கப் பின்பற்றப்படும் படிப்படியான வழிமுறை."
+    },
+    "example": "Binary search is a fast algorithm for finding an item in a sorted list."
+  },
+  {
+    "id": 2,
+    "term": "Variable",
+    "phonetic": "VAIR-ee-uh-buhl",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "వేరియబుల్ (చరరాశి)",
+      "meaning": "కంప్యూటర్ మెమరీలో డేటా విలువను నిల్వ చేసే పేరుగల స్థలం."
+    },
+    "hi": {
+      "word": "वेरिएबल (चर)",
+      "meaning": "कंप्यूटर मेमोरी में डेटा मान संग्रहीत करने के लिए एक नामित स्थान।"
+    },
+    "ta": {
+      "word": "மாறி (Variable)",
+      "meaning": "கணினி நினைவகத்தில் தரவைச் சேமிக்கும் பெயரிடப்பட்ட இடம்."
+    },
+    "example": "Declare a variable named count to store the number of students."
+  },
+  {
+    "id": 3,
+    "term": "Compiler",
+    "phonetic": "kuhm-PY-ler",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "కంపైలర్ (సంకలని)",
+      "meaning": "సోర్స్ కోడ్‌ను కంప్యూటర్ అర్థం చేసుకునే మెషిన్ కోడ్‌గా మార్చే ప్రోగ్రామ్."
+    },
+    "hi": {
+      "word": "कंपाइलर (संकलक)",
+      "meaning": "एक प्रोग्राम जो सोर्स कोड को मशीन कोड में अनुवादित करता है।"
+    },
+    "ta": {
+      "word": "தொகுப்பி (Compiler)",
+      "meaning": "நிரல் குறியீட்டை இயந்திர மொழியாக மாற்றும் மென்பொருள்."
+    },
+    "example": "The C++ compiler reported a missing semicolon on line twelve."
+  },
+  {
+    "id": 4,
+    "term": "Recursion",
+    "phonetic": "ri-KUR-zhuhn",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "రికర్షన్ (పునరావృతం)",
+      "meaning": "ఒక ఫంక్షన్ తనను తాను తిరిగి పిలుచుకునే ప్రోగ్రామింగ్ పద్ధతి."
+    },
+    "hi": {
+      "word": "रिकर्शन (पुनरावर्तन)",
+      "meaning": "एक ऐसी तकनीक जहाँ कोई फ़ंक्शन स्वयं को ही कॉल करता है।"
+    },
+    "ta": {
+      "word": "சுழற்சி (Recursion)",
+      "meaning": "ஒரு செயலி தன்னையே மீண்டும் அழைக்கும் நிரலாக்க முறை."
+    },
+    "example": "We used recursion to calculate the factorial of a number cleanly."
+  },
+  {
+    "id": 5,
+    "term": "Iteration",
+    "phonetic": "it-uh-RAY-shuhn",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ఇటరేషన్ (ఆవర్తనం)",
+      "meaning": "ఒక షరతు నెరవేరే వరకు సూచనల సమూహాన్ని మళ్లీ మళ్లీ అమలు చేయడం."
+    },
+    "hi": {
+      "word": "इटरेशन (पुनरावृत्ति)",
+      "meaning": "किसी शर्त के पूरा होने तक निर्देशों के समूह को बार-बार दोहराना।"
+    },
+    "ta": {
+      "word": "மறுசெய்கை (Iteration)",
+      "meaning": "ஒரு நிபந்தனை முடியும் வரை கட்டளைகளை மீண்டும் மீண்டும் இயக்குதல்."
+    },
+    "example": "Each iteration of the loop processes one student record."
+  },
+  {
+    "id": 6,
+    "term": "Debugging",
+    "phonetic": "dee-BUG-ing",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "డీబగ్గింగ్ (దోష సవరణ)",
+      "meaning": "సాఫ్ట్‌వేర్ కోడ్‌లోని లోపాలను గుర్తించి సరిదిద్దే ప్రక్రియ."
+    },
+    "hi": {
+      "word": "डीबगिंग (त्रुटि निवारण)",
+      "meaning": "सॉफ़्टवेयर कोड में बग या त्रुटियों को खोजने और ठीक करने की प्रक्रिया।"
+    },
+    "ta": {
+      "word": "பிழைதிருத்தம் (Debugging)",
+      "meaning": "நிரலில் உள்ள பிழைகளைக் கண்டறிந்து சரிசெய்யும் செயல்முறை."
+    },
+    "example": "Effective debugging saved our team hours during the hackathon."
+  },
+  {
+    "id": 7,
+    "term": "Complexity",
+    "phonetic": "kuhm-PLEK-si-tee",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "కాంప్లెక్సిటీ (సంక్లిష్టత)",
+      "meaning": "అల్గారిథమ్ అమలు కావడానికి పట్టే సమయం మరియు మెమరీ కొలత."
+    },
+    "hi": {
+      "word": "कॉम्प्लेक्सिटी (जटिलता)",
+      "meaning": "किसी एल्गोरिथ्म को चलाने के लिए आवश्यक समय और मेमोरी का माप।"
+    },
+    "ta": {
+      "word": "சிக்கல்தன்மை (Complexity)",
+      "meaning": "ஒரு அல்காரிதம் இயங்கத் தேவைப்படும் நேரம் மற்றும் நினைவக அளவு."
+    },
+    "example": "Reducing time complexity from O(n²) to O(n log n) sped up the search."
+  },
+  {
+    "id": 8,
+    "term": "Array",
+    "phonetic": "uh-RAY",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "అర్రే (శ్రేణి)",
+      "meaning": "ఒకే రకమైన డేటా అంశాలను వరుస మెమరీ స్థానాల్లో నిల్వ చేసే నిర్మాణం."
+    },
+    "hi": {
+      "word": "ऐरे (सारणी)",
+      "meaning": "समान प्रकार के डेटा तत्वों को क्रमबद्ध मेमोरी में रखने की संरचना।"
+    },
+    "ta": {
+      "word": "அணி (Array)",
+      "meaning": "ஒரே வகைத் தரவுகளை வரிசையாகச் சேமிக்கும் தரவுக் கட்டமைப்பு."
+    },
+    "example": "An array allows instant access to any element using its index."
+  },
+  {
+    "id": 9,
+    "term": "Parameter",
+    "phonetic": "puh-RAM-i-ter",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "పారామీటర్ (పరామితి)",
+      "meaning": "ఒక ఫంక్షన్‌కు ఇన్‌పుట్‌గా పంపే ప్రత్యేక వేరియబుల్."
+    },
+    "hi": {
+      "word": "पैरामीटर (मापदंड)",
+      "meaning": "किसी फ़ंक्शन में इनपुट के रूप में भेजा जाने वाला विशेष चर।"
+    },
+    "ta": {
+      "word": "அளவுரு (Parameter)",
+      "meaning": "ஒரு செயலிக்கு உள்ளீடாக அனுப்பப்படும் மாறி."
+    },
+    "example": "Pass the user ID as a parameter to fetch profile details."
+  },
+  {
+    "id": 10,
+    "term": "Syntax",
+    "phonetic": "SIN-taks",
+    "unit": "Computing & Algorithms",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "సింటాక్స్ (వాక్యనిర్మాణ నియమం)",
+      "meaning": "ప్రోగ్రామింగ్ భాషలో కోడ్ రాయడానికి పాటించాల్సిన వ్యాకరణ నియమాలు."
+    },
+    "hi": {
+      "word": "सिंटैक्स (वाक्य-विन्यास)",
+      "meaning": "किसी प्रोग्रामिंग भाषा में सही कोड लिखने के व्याकरणिक नियम।"
+    },
+    "ta": {
+      "word": "தொடரியல் (Syntax)",
+      "meaning": "நிரலாக்க மொழியில் குறியீடு எழுதுவதற்கான இலக்கண விதிகள்."
+    },
+    "example": "Python is popular among beginners because of its clean syntax."
+  },
+  {
+    "id": 11,
+    "term": "Database",
+    "phonetic": "DAY-tuh-bays",
+    "unit": "Data & Databases",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "డేటాబేస్ (దత్తాంశ నిధి)",
+      "meaning": "సమాచారాన్ని సులభంగా వెతకడానికి మరియు నిర్వహించడానికి వీలుగా నిల్వ చేసే వ్యవస్థ."
+    },
+    "hi": {
+      "word": "डेटाबेस (आंकड़ा संचय)",
+      "meaning": "व्यवस्थित रूप से संग्रहीत डेटा का संग्रह जिसे आसानी से खोजा जा सके।"
+    },
+    "ta": {
+      "word": "தரவுத்தளம் (Database)",
+      "meaning": "தகவல்களை ஒழுங்கமைத்துச் சேமிக்கும் மின்னணு அமைப்பு."
+    },
+    "example": "All student exam results are securely stored in the college database."
+  },
+  {
+    "id": 12,
+    "term": "Query",
+    "phonetic": "KWEER-ee",
+    "unit": "Data & Databases",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "క్వెరీ (ప్రశ్న / అభ్యర్థన)",
+      "meaning": "డేటాబేస్ నుండి నిర్దిష్ట సమాచారాన్ని పొందడానికి రాసే ఆదేశం."
+    },
+    "hi": {
+      "word": "क्वेरी (पृच्छा)",
+      "meaning": "डेटाबेस से विशिष्ट जानकारी प्राप्त करने के लिए लिखा गया निर्देश।"
+    },
+    "ta": {
+      "word": "வினவல் (Query)",
+      "meaning": "தரவுத்தளத்திலிருந்து குறிப்பிட்ட தகவலைப் பெற எழுதப்படும் கட்டளை."
+    },
+    "example": "Write an SQL query to list all students scoring above 90 percent."
+  },
+  {
+    "id": 13,
+    "term": "Schema",
+    "phonetic": "SKEE-muh",
+    "unit": "Data & Databases",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "స్కీమా (రూపరేఖ)",
+      "meaning": "డేటాబేస్‌లోని టేబుల్స్ మరియు వాటి మధ్య సంబంధాల నిర్మాణ నమూనా."
+    },
+    "hi": {
+      "word": "स्कीमा (रूपरेखा)",
+      "meaning": "डेटाबेस की तालिकाओं और उनके संबंधों की तार्किक संरचना।"
+    },
+    "ta": {
+      "word": "திட்டவரை (Schema)",
+      "meaning": "தரவுத்தள அட்டவணைகள் மற்றும் அவற்றின் தொடர்புகளின் கட்டமைப்பு."
+    },
+    "example": "We designed the database schema before writing any backend code."
+  },
+  {
+    "id": 14,
+    "term": "Normalization",
+    "phonetic": "nor-muh-li-ZAY-shuhn",
+    "unit": "Data & Databases",
+    "difficulty": "Advanced",
+    "te": {
+      "word": "నార్మలైజేషన్ (సాధారణీకరణ)",
+      "meaning": "డేటా పునరావృతాన్ని తగ్గించడానికి డేటాబేస్ టేబుల్స్‌ను విభజించే ప్రక్రియ."
+    },
+    "hi": {
+      "word": "नॉर्मलाइज़ेशन (सामान्यीकरण)",
+      "meaning": "डेटा दोहराव को कम करने के लिए तालिकाओं को व्यवस्थित करने की प्रक्रिया।"
+    },
+    "ta": {
+      "word": "இயல்பாக்கம் (Normalization)",
+      "meaning": "தரவு நகல்களைக் குறைக்க அட்டவணைகளை ஒழுங்கமைக்கும் முறை."
+    },
+    "example": "Database normalization prevents duplicate customer addresses."
+  },
+  {
+    "id": 15,
+    "term": "Index",
+    "phonetic": "IN-deks",
+    "unit": "Data & Databases",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ఇండెక్స్ (సూచిక)",
+      "meaning": "డేటాబేస్‌లో సమాచారాన్ని వేగంగా వెతకడానికి ఉపయోగించే డేటా నిర్మాణం."
+    },
+    "hi": {
+      "word": "इंडेक्स (अनुक्रमणिका)",
+      "meaning": "डेटाबेस में रिकॉर्ड को तेज़ी से खोजने के लिए बनी विशेष संरचना।"
+    },
+    "ta": {
+      "word": "சுட்டெண் (Index)",
+      "meaning": "தரவுத்தளத்தில் தகவல்களை விரைவாகத் தேட உதவும் அமைப்பு."
+    },
+    "example": "Adding an index on the roll number column made searches ten times faster."
+  },
+  {
+    "id": 16,
+    "term": "Transaction",
+    "phonetic": "tran-ZAK-shuhn",
+    "unit": "Data & Databases",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ట్రాన్సాక్షన్ (లావాదేవీ)",
+      "meaning": "పూర్తిగా విజయవంతం కావాలి లేదా పూర్తిగా రద్దు కావాలి అనే డేటాబేస్ పని."
+    },
+    "hi": {
+      "word": "ट्रांज़ैक्शन (लेन-देन)",
+      "meaning": "डेटाबेस संचालन की एक इकाई जो या तो पूरी तरह सफल होती है या रद्द।"
+    },
+    "ta": {
+      "word": "பரிவர்த்தனை (Transaction)",
+      "meaning": "முழுமையாக வெற்றியடைய அல்லது ரத்தாக வேண்டிய தரவுத்தளச் செயல்."
+    },
+    "example": "Bank transfers use database transactions so money is never lost."
+  },
+  {
+    "id": 17,
+    "term": "Primary Key",
+    "phonetic": "PRY-mer-ee kee",
+    "unit": "Data & Databases",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ప్రైమరీ కీ (ప్రాథమిక కీ)",
+      "meaning": "టేబుల్‌లోని ప్రతి వరుసను ప్రత్యేకంగా గుర్తించే విలువ."
+    },
+    "hi": {
+      "word": "प्राइमरी की (प्राथमिक कुंजी)",
+      "meaning": "तालिका की प्रत्येक पंक्ति को विशिष्ट रूप से पहचानने वाला स्तंभ।"
+    },
+    "ta": {
+      "word": "முதன்மைத் திறவுகோல் (Primary Key)",
+      "meaning": "அட்டவணையில் ஒவ்வொரு பதிவையும் தனித்துவமாக அடையாளம் காணும் மதிப்பு."
+    },
+    "example": "Every student has a unique registration number as their primary key."
+  },
+  {
+    "id": 18,
+    "term": "Redundancy",
+    "phonetic": "ri-DUN-duhn-see",
+    "unit": "Data & Databases",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "రిడండన్సీ (అనవసర పునరావృతం)",
+      "meaning": "ఒకే డేటాను ఒకటి కంటే ఎక్కువ చోట్ల అనవసరంగా నిల్వ చేయడం."
+    },
+    "hi": {
+      "word": "रिडंडेंसी (अतिरेक)",
+      "meaning": "एक ही डेटा को कई स्थानों पर अनावश्यक रूप से संग्रहीत करना।"
+    },
+    "ta": {
+      "word": "மிகைமை (Redundancy)",
+      "meaning": "ஒரே தரவைப் பல இடங்களில் தேவையின்றிச் சேமித்தல்."
+    },
+    "example": "Eliminating data redundancy saves storage and prevents inconsistencies."
+  },
+  {
+    "id": 19,
+    "term": "Encryption",
+    "phonetic": "en-KRIP-shuhn",
+    "unit": "Data & Databases",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ఎన్‌క్రిప్షన్ (గూఢలిపీకరణ)",
+      "meaning": "అనధికార వ్యక్తులు చదవకుండా సమాచారాన్ని రహస్య కోడ్‌లోకి మార్చడం."
+    },
+    "hi": {
+      "word": "एन्क्रिप्शन (कूटलेखन)",
+      "meaning": "अनधिकृत पहुंच को रोकने के लिए डेटा को गुप्त कोड में बदलना।"
+    },
+    "ta": {
+      "word": "மறையாக்கம் (Encryption)",
+      "meaning": "அங்கீகரிக்கப்படாதவர்கள் படிக்க முடியாதபடி தரவை ரகசியக் குறியீடாக மாற்றுதல்."
+    },
+    "example": "End-to-end encryption protects your messages from hackers."
+  },
+  {
+    "id": 20,
+    "term": "Backup",
+    "phonetic": "BAK-up",
+    "unit": "Data & Databases",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "బ్యాకప్ (నకలు నిల్వ)",
+      "meaning": "డేటా నష్టపోయినప్పుడు తిరిగి పొందడానికి భద్రపరిచే అదనపు కాపీ."
+    },
+    "hi": {
+      "word": "बैकअप (प्रतिलिपि)",
+      "meaning": "डेटा खो जाने पर पुनर्प्राप्ति के लिए सुरक्षित रखी गई अतिरिक्त प्रति।"
+    },
+    "ta": {
+      "word": "காப்பு நகல் (Backup)",
+      "meaning": "தரவு இழப்பு ஏற்பட்டால் மீட்டெடுக்கச் சேமிக்கப்படும் கூடுதல் நகல்."
+    },
+    "example": "Always keep a cloud backup of your final year project files."
+  },
+  {
+    "id": 21,
+    "term": "Bandwidth",
+    "phonetic": "BAND-width",
+    "unit": "Web & Cloud",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "బ్యాండ్‌విడ్త్ (పట్టీ వెడల్పు)",
+      "meaning": "ఒక సెకనులో ఇంటర్నెట్ కనెక్షన్ ద్వారా ప్రసారమయ్యే గరిష్ట డేటా సామర్థ్యం."
+    },
+    "hi": {
+      "word": "बैंडविड्थ",
+      "meaning": "एक सेकंड में नेटवर्क कनेक्शन पर स्थानांतरित होने वाले डेटा की अधिकतम मात्रा।"
+    },
+    "ta": {
+      "word": "அலைக்கற்றை (Bandwidth)",
+      "meaning": "ஒரு வினாடியில் இணைய இணைப்பு வழியாக அனுப்பக்கூடிய அதிகபட்ச தரவு அளவு."
+    },
+    "example": "Our app uses synthetic speech so it works smoothly on low bandwidth."
+  },
+  {
+    "id": 22,
+    "term": "Latency",
+    "phonetic": "LAY-tuhn-see",
+    "unit": "Web & Cloud",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "లేటెన్సీ (ఆలస్యం)",
+      "meaning": "ఒక అభ్యర్థన పంపినప్పటి నుండి ప్రతిస్పందన రావడానికి పట్టే సమయం."
+    },
+    "hi": {
+      "word": "लेटेंसी (विलंबता)",
+      "meaning": "डेटा अनुरोध भेजने और प्रतिक्रिया प्राप्त होने के बीच लगने वाला समय।"
+    },
+    "ta": {
+      "word": "தாமத நேரம் (Latency)",
+      "meaning": "ஒரு கோரிக்கை அனுப்பப்பட்டு பதில் கிடைப்பதற்கு இடைப்பட்ட நேரம்."
+    },
+    "example": "Edge servers reduce latency for users in rural towns."
+  },
+  {
+    "id": 23,
+    "term": "Authentication",
+    "phonetic": "aw-then-ti-KAY-shuhn",
+    "unit": "Web & Cloud",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "అథెంటికేషన్ (ప్రామాణీకరణ)",
+      "meaning": "వినియోగదారు గుర్తింపును పాస్‌వర్డ్ లేదా OTP ద్వారా నిర్ధారించే ప్రక్రియ."
+    },
+    "hi": {
+      "word": "ऑथेंटिकेशन (प्रमाणीकरण)",
+      "meaning": "पासवर्ड या ओटीपी के माध्यम से उपयोगकर्ता की पहचान सत्यापित करने की प्रक्रिया।"
+    },
+    "ta": {
+      "word": "அங்கீகாரம் (Authentication)",
+      "meaning": "கடவுச்சொல் மூலம் பயனரின் அடையாளத்தை உறுதிப்படுத்தும் செயல்முறை."
+    },
+    "example": "Two-factor authentication adds an extra security layer to student portals."
+  },
+  {
+    "id": 24,
+    "term": "Deployment",
+    "phonetic": "di-PLOY-muhnt",
+    "unit": "Web & Cloud",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "డిప్లాయ్‌మెంట్ (వినియోగ స్థాపన)",
+      "meaning": "రూపొందించిన సాఫ్ట్‌వేర్‌ను వినియోగదారులకు అందుబాటులోకి తీసుకురావడం."
+    },
+    "hi": {
+      "word": "डिप्लॉयमेंट (परिनियोजन)",
+      "meaning": "तैयार सॉफ़्टवेयर को लाइव सर्वर पर उपयोगकर्ताओं के लिए उपलब्ध कराना।"
+    },
+    "ta": {
+      "word": "நிறுவல் (Deployment)",
+      "meaning": "உருவாக்கப்பட்ட மென்பொருளைப் பயனர்கள் பயன்படுத்த வெளியிடுதல்."
+    },
+    "example": "Automated deployment publishes our updates within two minutes."
+  },
+  {
+    "id": 25,
+    "term": "Scalability",
+    "phonetic": "skay-luh-BIL-i-tee",
+    "unit": "Web & Cloud",
+    "difficulty": "Advanced",
+    "te": {
+      "word": "స్కేలబిలిటీ (విస్తరణ సామర్థ్యం)",
+      "meaning": "వినియోగదారుల సంఖ్య పెరిగినా సిస్టమ్ సమర్థవంతంగా పనిచేసే సామర్థ్యం."
+    },
+    "hi": {
+      "word": "स्केलेबिलिटी (मापनीयता)",
+      "meaning": "उपयोगकर्ताओं की संख्या बढ़ने पर भी सिस्टम के सुचारू रूप से कार्य करने की क्षमता।"
+    },
+    "ta": {
+      "word": "விரிவாக்கத்திறன் (Scalability)",
+      "meaning": "பயனர்கள் அதிகரித்தாலும் அமைப்பு தடையின்றிச் செயல்படும் திறன்."
+    },
+    "example": "Cloud hosting gives our platform scalability during national exams."
+  },
+  {
+    "id": 26,
+    "term": "Interface",
+    "phonetic": "IN-ter-fays",
+    "unit": "Web & Cloud",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ఇంటర్‌ఫేస్ (అంతర్ముఖి)",
+      "meaning": "వినియోగదారు మరియు కంప్యూటర్ మధ్య సంభాషణ జరిపే తెర లేదా మార్గం."
+    },
+    "hi": {
+      "word": "इंटरफ़ेस (अंतराफलक)",
+      "meaning": "वह माध्यम या स्क्रीन जिसके द्वारा उपयोगकर्ता और सिस्टम संवाद करते हैं।"
+    },
+    "ta": {
+      "word": "இடைமுகம் (Interface)",
+      "meaning": "பயனரும் கணினியும் தொடர்பு கொள்ளும் திரை அல்லது வழி."
+    },
+    "example": "A bilingual user interface helps regional students learn faster."
+  },
+  {
+    "id": 27,
+    "term": "Protocol",
+    "phonetic": "PROH-tuh-kol",
+    "unit": "Web & Cloud",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ప్రోటోకాల్ (నియమావళి)",
+      "meaning": "నెట్‌వర్క్‌లో పరికరాల మధ్య డేటా మార్పిడికి నిర్దేశించిన నియమాలు."
+    },
+    "hi": {
+      "word": "प्रोटोकॉल (नियमावली)",
+      "meaning": "नेटवर्क पर उपकरणों के बीच डेटा संचार के लिए निर्धारित नियमों का समूह।"
+    },
+    "ta": {
+      "word": "நெறிமுறை (Protocol)",
+      "meaning": "பிணையத்தில் சாதனங்களுக்கிடையே தரவு பரிமாற்றத்திற்கான விதிகள்."
+    },
+    "example": "HTTPS is a secure protocol used for browsing websites safely."
+  },
+  {
+    "id": 28,
+    "term": "Server",
+    "phonetic": "SUR-ver",
+    "unit": "Web & Cloud",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "సర్వర్ (సేవక కంప్యూటర్)",
+      "meaning": "నెట్‌వర్క్‌లోని ఇతర కంప్యూటర్లకు డేటా మరియు సేవలను అందించే కంప్యూటర్."
+    },
+    "hi": {
+      "word": "सर्वर",
+      "meaning": "एक शक्तिशाली कंप्यूटर जो नेटवर्क पर अन्य उपकरणों को डेटा और सेवाएं प्रदान करता है।"
+    },
+    "ta": {
+      "word": "சேவையகம் (Server)",
+      "meaning": "பிணையத்தில் உள்ள பிற கணினிகளுக்குத் தரவுகளை வழங்கும் கணினி."
+    },
+    "example": "The Express server handles API requests from the mobile app."
+  },
+  {
+    "id": 29,
+    "term": "Repository",
+    "phonetic": "ri-POZ-i-tor-ee",
+    "unit": "Web & Cloud",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "రిపాజిటరీ (భాండాగారం)",
+      "meaning": "ప్రాజెక్ట్ కోడ్ మరియు ఫైళ్ల మార్పులను భద్రపరిచే కేంద్ర స్థలం."
+    },
+    "hi": {
+      "word": "रिपॉज़िटरी (भंडार)",
+      "meaning": "एक केंद्रीय स्थान जहाँ प्रोजेक्ट का सोर्स कोड और संस्करण इतिहास सहेजा जाता है।"
+    },
+    "ta": {
+      "word": "களஞ்சியம் (Repository)",
+      "meaning": "திட்டத்தின் குறியீடுகள் மற்றும் பதிப்புகளைச் சேமிக்கும் மைய இடம்."
+    },
+    "example": "Push your hackathon code to the GitHub repository before the deadline."
+  },
+  {
+    "id": 30,
+    "term": "Cache",
+    "phonetic": "KASH",
+    "unit": "Web & Cloud",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "క్యాష్ (తాత్కాలిక నిల్వ)",
+      "meaning": "తరచుగా ఉపయోగించే డేటాను వేగంగా పొందడానికి భద్రపరిచే తాత్కాలిక మెమరీ."
+    },
+    "hi": {
+      "word": "कैश (अस्थायी स्मृति)",
+      "meaning": "बार-बार उपयोग होने वाले डेटा को तेज़ी से लोड करने के लिए अस्थायी भंडारण।"
+    },
+    "ta": {
+      "word": "தற்காலிக நினைவகம் (Cache)",
+      "meaning": "அடிக்கடி பயன்படுத்தும் தரவை விரைவாகப் பெறச் சேமிக்கும் நினைவகம்."
+    },
+    "example": "Browser cache allows web apps to open quickly even offline."
+  },
+  {
+    "id": 31,
+    "term": "Neural Network",
+    "phonetic": "NOOR-uhl NET-wurk",
+    "unit": "AI & Networks",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "న్యూరల్ నెట్‌వర్క్ (నాడీ వలయం)",
+      "meaning": "మానవ మెదడు పనితీరును అనుకరిస్తూ నమూనాలను నేర్చుకునే AI వ్యవస్థ."
+    },
+    "hi": {
+      "word": "न्यूरल नेटवर्क (तंत्रिका जाल)",
+      "meaning": "मानव मस्तिष्क से प्रेरित एक एआई मॉडल जो डेटा से पैटर्न सीखता है।"
+    },
+    "ta": {
+      "word": "நரம்பியல் வலையமைப்பு (Neural Network)",
+      "meaning": "மனித மூளையைப் போலத் தரவுகளிலிருந்து கற்றுக்கொள்ளும் செயற்கை நுண்ணறிவு அமைப்பு."
+    },
+    "example": "A neural network recognizes spoken Telugu and English words accurately."
+  },
+  {
+    "id": 32,
+    "term": "Inference",
+    "phonetic": "IN-fer-uhns",
+    "unit": "AI & Networks",
+    "difficulty": "Advanced",
+    "te": {
+      "word": "ఇన్ఫరెన్స్ (అనుమానం / నిర్ణయం)",
+      "meaning": "శిక్షణ పొందిన AI మోడల్ కొత్త డేటా ఆధారంగా అంచనా వేయడం."
+    },
+    "hi": {
+      "word": "इन्फरेंस (अनुमान)",
+      "meaning": "प्रशिक्षित एआई मॉडल द्वारा नए डेटा पर भविष्यवाणी करने की प्रक्रिया।"
+    },
+    "ta": {
+      "word": "அனுமானம் (Inference)",
+      "meaning": "பயிற்சி பெற்ற AI மாதிரி புதிய தரவுகளுக்கு முடிவுகளைக் கணித்தல்."
+    },
+    "example": "On-device inference lets smartphones translate speech without internet."
+  },
+  {
+    "id": 33,
+    "term": "Dataset",
+    "phonetic": "DAY-tuh-set",
+    "unit": "AI & Networks",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "డేటాసెట్ (దత్తాంశ సమూహం)",
+      "meaning": "విశ్లేషణ లేదా మెషిన్ లెర్నింగ్ కోసం సేకరించిన సంబంధిత డేటా సమూహం."
+    },
+    "hi": {
+      "word": "डेटासेट (आंकड़ा समूह)",
+      "meaning": "विश्लेषण या मशीन लर्निंग प्रशिक्षण के लिए एकत्रित संबंधित डेटा का संग्रह।"
+    },
+    "ta": {
+      "word": "தரவுத்தொகுப்பு (Dataset)",
+      "meaning": "பகுப்பாய்வு மற்றும் இயந்திரக் கற்றலுக்காகத் திரட்டப்பட்ட தரவுகளின் தொகுப்பு."
+    },
+    "example": "Our JSON dataset contains fifty engineering terms in four languages."
+  },
+  {
+    "id": 34,
+    "term": "Accuracy",
+    "phonetic": "AK-yuh-ruh-see",
+    "unit": "AI & Networks",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "అక్యూరసీ (ఖచ్చితత్వం)",
+      "meaning": "అంచనాలు లేదా ఉచ్చారణ అసలు విలువకు ఎంత దగ్గరగా ఉందో తెలిపే కొలత."
+    },
+    "hi": {
+      "word": "एक्यूरेसी (सटीकता)",
+      "meaning": "किसी मॉडल या उच्चारण के सही होने का प्रतिशत माप।"
+    },
+    "ta": {
+      "word": "துல்லியம் (Accuracy)",
+      "meaning": "ஒரு கணிப்பு அல்லது உச்சரிப்பு எவ்வளவு சரியானது என்பதன் அளவு."
+    },
+    "example": "You achieved ninety-five percent pronunciation accuracy on that word."
+  },
+  {
+    "id": 35,
+    "term": "Tokenization",
+    "phonetic": "toh-kuh-ni-ZAY-shuhn",
+    "unit": "AI & Networks",
+    "difficulty": "Advanced",
+    "te": {
+      "word": "టోకెనైజేషన్ (పద విభజన)",
+      "meaning": "వాక్యాన్ని చిన్న పదాలు లేదా భాగాలుగా విభజించే ప్రక్రియ."
+    },
+    "hi": {
+      "word": "टोकनाइज़ेशन (खंडीकरण)",
+      "meaning": "किसी वाक्य को छोटे शब्दों या इकाइयों में विभाजित करने की प्रक्रिया।"
+    },
+    "ta": {
+      "word": "துண்டாக்கல் (Tokenization)",
+      "meaning": "ஒரு வாக்கியத்தைச் சிறிய சொற்களாக அல்லது கூறுகளாகப் பிரிக்கும் முறை."
+    },
+    "example": "Tokenization splits a sentence into words before language translation."
+  },
+  {
+    "id": 36,
+    "term": "Simulation",
+    "phonetic": "sim-yuh-LAY-shuhn",
+    "unit": "AI & Networks",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "సిమ్యులేషన్ (అనుకరణ)",
+      "meaning": "నిజ జీవిత ప్రక్రియను కంప్యూటర్ నమూనా ద్వారా ప్రయోగాత్మకంగా పరీక్షించడం."
+    },
+    "hi": {
+      "word": "सिमुलेशन (अनुकरण)",
+      "meaning": "कंप्यूटर मॉडल का उपयोग करके वास्तविक दुनिया की प्रणाली की नकल करना।"
+    },
+    "ta": {
+      "word": "உருவகப்படுத்துதல் (Simulation)",
+      "meaning": "உண்மையான செயல்முறையைக் கணினி மாதிரி மூலம் சோதனை செய்தல்."
+    },
+    "example": "Circuit simulation lets students test designs before buying components."
+  },
+  {
+    "id": 37,
+    "term": "Topology",
+    "phonetic": "tuh-POL-uh-jee",
+    "unit": "AI & Networks",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "టోపాలజీ (వలయ అమరిక)",
+      "meaning": "కంప్యూటర్ నెట్‌వర్క్‌లోని నోడ్స్ మరియు కేబుల్స్ అమరిక విధానం."
+    },
+    "hi": {
+      "word": "टोपोलॉजी (संरचना)",
+      "meaning": "कंप्यूटर नेटवर्क में उपकरणों और कनेक्शनों की भौतिक या तार्किक व्यवस्था।"
+    },
+    "ta": {
+      "word": "இடவியல் (Topology)",
+      "meaning": "கணினிப் பிணையத்தில் சாதனங்கள் இணைக்கப்பட்டுள்ள அமைப்பு முறை."
+    },
+    "example": "Star topology connects every lab computer to a central switch."
+  },
+  {
+    "id": 38,
+    "term": "Firewall",
+    "phonetic": "FYR-wawl",
+    "unit": "AI & Networks",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ఫైర్‌వాల్ (రక్షణ కవచం)",
+      "meaning": "అనధికార నెట్‌వర్క్ ట్రాఫిక్‌ను అడ్డుకునే భద్రతా వ్యవస్థ."
+    },
+    "hi": {
+      "word": "फ़ायरवॉल (सुरक्षा दीवार)",
+      "meaning": "अनधिकृत नेटवर्क ट्रैफ़िक को रोकने वाली सुरक्षा प्रणाली।"
+    },
+    "ta": {
+      "word": "தீச்சுவர் (Firewall)",
+      "meaning": "அங்கீகரிக்கப்படாத இணையத் தரவுகளைத் தடுக்கும் பாதுகாப்பு அமைப்பு."
+    },
+    "example": "The campus firewall blocks malicious websites automatically."
+  },
+  {
+    "id": 39,
+    "term": "Packet",
+    "phonetic": "PAK-it",
+    "unit": "AI & Networks",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ప్యాకెట్ (సమాచార పొట్లం)",
+      "meaning": "నెట్‌వర్క్ ద్వారా ప్రయాణించే డేటా యొక్క చిన్న విభాగం."
+    },
+    "hi": {
+      "word": "पैकेट",
+      "meaning": "नेटवर्क पर प्रसारित होने वाले डेटा की एक छोटी इकाई।"
+    },
+    "ta": {
+      "word": "தரவுப் பொட்டலம் (Packet)",
+      "meaning": "பிணையம் வழியாக அனுப்பப்படும் தரவின் சிறிய பகுதி."
+    },
+    "example": "Large files are split into thousands of packets over the internet."
+  },
+  {
+    "id": 40,
+    "term": "Heuristic",
+    "phonetic": "hyoo-RIS-tik",
+    "unit": "AI & Networks",
+    "difficulty": "Advanced",
+    "te": {
+      "word": "హ్యూరిస్టిక్ (అనుభవ సూత్రం)",
+      "meaning": "సమస్యకు వేగంగా ఆచరణాత్మక పరిష్కారం కనుగొనే అంచనా పద్ధతి."
+    },
+    "hi": {
+      "word": "ह्यूरिस्टिक (अनुमानी विधि)",
+      "meaning": "किसी कठिन समस्या का तेज़ और व्यावहारिक समाधान खोजने की तकनीक।"
+    },
+    "ta": {
+      "word": "பட்டறிவு முறை (Heuristic)",
+      "meaning": "சிக்கலுக்கு விரைவான நடைமுறைத் தீர்வைக் காணும் உத்தி."
+    },
+    "example": "GPS navigation uses a heuristic search to find the shortest route."
+  },
+  {
+    "id": 41,
+    "term": "Microcontroller",
+    "phonetic": "MY-kroh-kuhn-troh-ler",
+    "unit": "Hardware & Systems",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "మైక్రోకంట్రోలర్ (సూక్ష్మ నియంత్రకి)",
+      "meaning": "ఒకే చిప్‌పై ప్రాసెసర్, మెమరీ మరియు ఇన్‌పుట్/అవుట్‌పుట్ కలిగి ఉండే చిన్న కంప్యూటర్."
+    },
+    "hi": {
+      "word": "माइक्रोकंट्रोलर",
+      "meaning": "एक ही चिप पर प्रोसेसर, मेमोरी और इनपुट-आउटपुट वाला छोटा कंप्यूटर।"
+    },
+    "ta": {
+      "word": "நுண்கட்டுப்படுத்தி (Microcontroller)",
+      "meaning": "ஒரே சில்லில் செயலி மற்றும் நினைவகம் கொண்ட சிறிய கணினி."
+    },
+    "example": "Arduino uses a microcontroller to read temperature sensors."
+  },
+  {
+    "id": 42,
+    "term": "Semiconductor",
+    "phonetic": "SEM-ee-kuhn-duk-ter",
+    "unit": "Hardware & Systems",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "సెమీకండక్టర్ (అర్ధవాహకం)",
+      "meaning": "విద్యుత్ వాహకతను నియంత్రించగల సిలికాన్ వంటి పదార్థం."
+    },
+    "hi": {
+      "word": "सेमीकंडक्टर (अर्धचालक)",
+      "meaning": "सिलिकॉन जैसा पदार्थ जिसकी विद्युत चालकता को नियंत्रित किया जा सकता है।"
+    },
+    "ta": {
+      "word": "குறைக்கடத்தி (Semiconductor)",
+      "meaning": "மின்சாரம் கடத்தும் திறனைக் கட்டுப்படுத்தக்கூடிய சிலிக்கான் போன்ற பொருள்."
+    },
+    "example": "Every modern smartphone chip is made from semiconductor wafers."
+  },
+  {
+    "id": 43,
+    "term": "Calibration",
+    "phonetic": "kal-uh-BRAY-shuhn",
+    "unit": "Hardware & Systems",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "కాలిబ్రేషన్ (క్రమబద్ధీకరణ)",
+      "meaning": "పరికరం ఖచ్చితమైన కొలతలు ఇచ్చేలా సరిచేసే ప్రక్రియ."
+    },
+    "hi": {
+      "word": "कैलिब्रेशन (अंशांकन)",
+      "meaning": "सटीक माप सुनिश्चित करने के लिए किसी उपकरण को समायोजित करने की प्रक्रिया।"
+    },
+    "ta": {
+      "word": "அளவுத்திருத்தம் (Calibration)",
+      "meaning": "கருவி துல்லியமாக அளவிடுவதை உறுதிசெய்யச் சரிசெய்யும் முறை."
+    },
+    "example": "Sensor calibration is required before starting the lab experiment."
+  },
+  {
+    "id": 44,
+    "term": "Throughput",
+    "phonetic": "THROO-put",
+    "unit": "Hardware & Systems",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "త్రూపుట్ (నిర్వహణ వేగం)",
+      "meaning": "నిర్ణీత సమయంలో సిస్టమ్ పూర్తి చేయగల పని లేదా డేటా పరిమాణం."
+    },
+    "hi": {
+      "word": "थ्रूपुट (प्रवाह क्षमता)",
+      "meaning": "निश्चित समय में किसी सिस्टम द्वारा संसाधित डेटा या कार्य की कुल मात्रा।"
+    },
+    "ta": {
+      "word": "செயல்திறன் வீதம் (Throughput)",
+      "meaning": "குறிப்பிட்ட நேரத்தில் அமைப்பு செயலாக்கும் மொத்தத் தரவு அளவு."
+    },
+    "example": "Upgrading to an SSD dramatically increased disk throughput."
+  },
+  {
+    "id": 45,
+    "term": "Interrupt",
+    "phonetic": "IN-tuh-rupt",
+    "unit": "Hardware & Systems",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ఇంటరప్ట్ (అంతరాయ సంకేతం)",
+      "meaning": "తక్షణ శ్రద్ధ అవసరమని ప్రాసెసర్‌కు పంపే హార్డ్‌వేర్ లేదా సాఫ్ట్‌వేర్ సంకేతం."
+    },
+    "hi": {
+      "word": "इंटरप्ट (व्यवधान संकेत)",
+      "meaning": "प्रोसेसर का तत्काल ध्यान आकर्षित करने के लिए भेजा गया संकेत।"
+    },
+    "ta": {
+      "word": "குறுக்கீடு (Interrupt)",
+      "meaning": "செயலியின் உடனடி கவனத்தைக் கோரும் வன்பொருள் அல்லது மென்பொருள் சமிக்ஞை."
+    },
+    "example": "Pressing a key triggers a hardware interrupt to the CPU."
+  },
+  {
+    "id": 46,
+    "term": "Architecture",
+    "phonetic": "AHR-ki-tek-cher",
+    "unit": "Hardware & Systems",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ఆర్కిటెక్చర్ (నిర్మాణ శైలి)",
+      "meaning": "కంప్యూటర్ లేదా సాఫ్ట్‌వేర్ భాగాల సమగ్ర రూపకల్పన మరియు అనుసంధానం."
+    },
+    "hi": {
+      "word": "आर्किटेक्चर (वास्तुकला)",
+      "meaning": "कंप्यूटर या सॉफ़्टवेयर प्रणाली के घटकों की समग्र संरचना और डिज़ाइन।"
+    },
+    "ta": {
+      "word": "கட்டமைப்பு (Architecture)",
+      "meaning": "கணினி அல்லது மென்பொருள் கூறுகளின் ஒட்டுமொத்த வடிவமைப்பு."
+    },
+    "example": "ARM architecture powers almost all modern mobile processors."
+  },
+  {
+    "id": 47,
+    "term": "Firmware",
+    "phonetic": "FURM-wair",
+    "unit": "Hardware & Systems",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ఫర్మ్‌వేర్ (స్థిర సాఫ్ట్‌వేర్)",
+      "meaning": "హార్డ్‌వేర్ పరికరం లోపల శాశ్వతంగా నిక్షిప్తం చేసిన నియంత్రణ సాఫ్ట్‌వేర్."
+    },
+    "hi": {
+      "word": "फ़र्मवेयर",
+      "meaning": "हार्डवेयर उपकरण के भीतर स्थायी रूप से संग्रहीत नियंत्रण सॉफ़्टवेयर।"
+    },
+    "ta": {
+      "word": "நிலைபொருள் (Firmware)",
+      "meaning": "வன்பொருள் சாதனத்திற்குள் நிரந்தரமாகப் பதிக்கப்பட்ட மென்பொருள்."
+    },
+    "example": "Update the router firmware to fix wireless stability issues."
+  },
+  {
+    "id": 48,
+    "term": "Concurrency",
+    "phonetic": "kuhn-KUR-uhn-see",
+    "unit": "Hardware & Systems",
+    "difficulty": "Advanced",
+    "te": {
+      "word": "కంకరెన్సీ (ఏకకాల నిర్వహణ)",
+      "meaning": "ఒకే సమయంలో అనేక పనులను సమన్వయంతో నిర్వహించే సామర్థ్యం."
+    },
+    "hi": {
+      "word": "कॉनकरेंसी (समवर्तीता)",
+      "meaning": "एक ही समय अवधि में कई कार्यों को संभालने की प्रणाली की क्षमता।"
+    },
+    "ta": {
+      "word": "ஒருங்கமைவு (Concurrency)",
+      "meaning": "ஒரே நேரத்தில் பல பணிகளைக் கையாளும் அமைப்பின் திறன்."
+    },
+    "example": "Concurrency allows a web server to serve thousands of students at once."
+  },
+  {
+    "id": 49,
+    "term": "Optimization",
+    "phonetic": "op-tuh-mi-ZAY-shuhn",
+    "unit": "Hardware & Systems",
+    "difficulty": "Intermediate",
+    "te": {
+      "word": "ఆప్టిమైజేషన్ (అనుకూలీకరణ)",
+      "meaning": "తక్కువ వనరులతో గరిష్ట వేగం మరియు సామర్థ్యం సాధించేలా మెరుగుపరచడం."
+    },
+    "hi": {
+      "word": "ऑप्टिमाइज़ेशन (अनुकूलन)",
+      "meaning": "कम संसाधनों में अधिकतम गति और दक्षता प्राप्त करने के लिए सुधार करना।"
+    },
+    "ta": {
+      "word": "உகப்பாக்கம் (Optimization)",
+      "meaning": "குறைந்த வளங்களில் அதிக வேகமும் திறனும் பெற மேம்படுத்துதல்."
+    },
+    "example": "Code optimization reduced battery usage on low-cost smartphones."
+  },
+  {
+    "id": 50,
+    "term": "Prototype",
+    "phonetic": "PROH-tuh-typ",
+    "unit": "Hardware & Systems",
+    "difficulty": "Beginner",
+    "te": {
+      "word": "ప్రోటోటైప్ (నమూనా రూపం)",
+      "meaning": "తుది ఉత్పత్తికి ముందు పరీక్షించడానికి తయారుచేసే ప్రాథమిక నమూనా."
+    },
+    "hi": {
+      "word": "प्रोटोटाइप (आद्यप्ररूप)",
+      "meaning": "अंतिम उत्पाद से पहले परीक्षण के लिए बनाया गया प्रारंभिक मॉडल।"
+    },
+    "ta": {
+      "word": "முன்மாதிரி (Prototype)",
+      "meaning": "இறுதித் தயாரிப்புக்கு முன் சோதனைக்காக உருவாக்கப்படும் ஆரம்ப மாதிரி."
+    },
+    "example": "We built a working prototype of BhashaBuddy in twenty-four hours."
+  }
+]
